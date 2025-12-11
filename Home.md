@@ -17,7 +17,7 @@ Welcome to the web10-boostcamp wiki!
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/ac219718-515d-4183-b938-9eab324dfd28" width="120"><br>
-      <b>(미정)</b>
+      <b>이안</b>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/0d5ac7dc-6fb4-4c1a-b9a4-057f09bcf186" width="120"><br>
