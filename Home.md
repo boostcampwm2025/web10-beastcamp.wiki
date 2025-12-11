@@ -8,11 +8,11 @@ Welcome to the web10-boostcamp wiki!
       <b>Jerry</b>
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/eee30aa1-ecf8-46c8-8591-dc65ab354287" width="120"><br>
+      <img src="https://github.com/user-attachments/assets/9a4c1b24-6dba-4146-925d-1ca42fc9e148" width="120"><br>
       <b>Parrot</b>
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/9a4c1b24-6dba-4146-925d-1ca42fc9e148" width="120"><br>
+      <img src="https://github.com/user-attachments/assets/eee30aa1-ecf8-46c8-8591-dc65ab354287" width="120"><br>
       <b>Happy</b>
     </td>
     <td align="center">
