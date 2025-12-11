@@ -28,7 +28,7 @@ Welcome to the web10-boostcamp wiki!
   <!-- 캠퍼 ID (sub 전용 행) -->
   <tr>
     <td align="center"><a href="https://github.com/viixix">J285_함형민</a></td>
-    <td align="center"><a href="https://github.com/flowersayo">J042_김서현</a></td>
+    <td align="center"><a href="https://github.com/flowersayo">J042_김서연</a></td>
     <td align="center"><a href="https://github.com/ParkTjgus">J110_박서현</a></td>
     <td align="center"><a href="https://github.com/JichanPark12">J124_박지찬</a></td>
     <td align="center"><a href="https://github.com/shininghyunho">J277_최현호</a></td>
