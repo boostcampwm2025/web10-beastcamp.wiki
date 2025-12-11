@@ -4,23 +4,23 @@ Welcome to the web10-boostcamp wiki!
   <!-- 사진 + 영어이름 -->
   <tr>
     <td align="center">
-      <img src="https://avatars.githubusercontent.com/u/176555595?v=4" width="120"><br>
+      <img src="https://github.com/user-attachments/assets/de6d9fe8-09df-4320-a688-4bdb42ac0470" width="120"><br>
       <b>Rooney</b>
     </td>
     <td align="center">
-      <img src="https://avatars.githubusercontent.com/u/141974597?v=4" width="120"><br>
+      <img src="https://github.com/user-attachments/assets/eee30aa1-ecf8-46c8-8591-dc65ab354287" width="120"><br>
       <b>Jack</b>
     </td>
     <td align="center">
-      <img src="https://avatars.githubusercontent.com/u/29221823?v=4" width="120"><br>
+      <img src="https://github.com/user-attachments/assets/9a4c1b24-6dba-4146-925d-1ca42fc9e148" width="120"><br>
       <b>Willy</b>
     </td>
     <td align="center">
-      <img src="https://avatars.githubusercontent.com/u/80333011?v=4" width="120"><br>
+      <img src="https://github.com/user-attachments/assets/ac219718-515d-4183-b938-9eab324dfd28" width="120"><br>
       <b>June</b>
     </td>
     <td align="center">
-      <img src="https://avatars.githubusercontent.com/u/143408530?v=4" width="120"><br>
+      <img src="https://github.com/user-attachments/assets/0d5ac7dc-6fb4-4c1a-b9a4-057f09bcf186" width="120"><br>
       <b>Tom</b>
     </td>
   </tr>
