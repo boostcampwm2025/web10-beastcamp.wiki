@@ -1,4 +1,5 @@
-Welcome to the web10-boostcamp wiki!
+# 팀 맹수
+안녕하세요. 매서운 팀 맹수입니다.
 
 <table>
   <!-- 사진 + 영어이름 -->
