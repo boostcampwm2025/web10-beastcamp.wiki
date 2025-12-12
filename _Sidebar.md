@@ -16,5 +16,5 @@
 - 💼 [회의록 캘린더]()
 
 ## 발표 자료
-- 1️⃣ [1주차 데모]()
+- 1️⃣ [1주차 데모](https://docs.google.com/presentation/d/10fcgdJwRQQsNQlSCct45udtAzfOgdw3s/edit?usp=drive_link&ouid=106408372518244439195&rtpof=true&sd=true)
 - 2️⃣ [2주차 데모]()
