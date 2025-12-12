@@ -13,7 +13,7 @@
 ## 회의록
 
 - 📆 [데일리 스크럼 캘린더(미정)]()
-- 💼 [회의록 캘린더(미정)]()
+- 💼 [회의록 캘린더](https://www.notion.so/chaegang/2c4748edda9b808fb6e7fffd673e3fda)
 
 ## 발표 자료
 - 1️⃣ [1주차 데모](https://docs.google.com/presentation/d/10fcgdJwRQQsNQlSCct45udtAzfOgdw3s/edit?usp=drive_link&ouid=106408372518244439195&rtpof=true&sd=true)
