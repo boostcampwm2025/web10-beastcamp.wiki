@@ -3,18 +3,18 @@
 
 ## 팀 문화
 
-- 🤝 [Ground Rule]()
-- 🔒 [Convention]()
-- 🌳 [Git Branch 전략]()
+- 🤝 [Ground Rule(미정)]()
+- 🔒 [Convention(미정)]()
+- 🌳 [Git Branch 전략(미정)]()
 
 ## 주요 문서 
 - 📝 [기획서](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ## 회의록
 
-- 📆 [데일리 스크럼 캘린더]()
-- 💼 [회의록 캘린더]()
+- 📆 [데일리 스크럼 캘린더(미정)]()
+- 💼 [회의록 캘린더(미정)]()
 
 ## 발표 자료
 - 1️⃣ [1주차 데모](https://docs.google.com/presentation/d/10fcgdJwRQQsNQlSCct45udtAzfOgdw3s/edit?usp=drive_link&ouid=106408372518244439195&rtpof=true&sd=true)
-- 2️⃣ [2주차 데모]()
+- 2️⃣ [2주차 데모(미정)]()
