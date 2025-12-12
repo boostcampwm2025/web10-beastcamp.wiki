@@ -6,7 +6,7 @@
 - 🤝 [Ground Rule(미정)]()
 - 🔒 [Convention(미정)]()
 - 🌳 [Git Branch 전략(미정)]()
-
+- 🔎 [기술 문서(미정)]()
 ## 주요 문서 
 - 📝 [기획서](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
