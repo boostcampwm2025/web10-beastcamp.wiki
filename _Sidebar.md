@@ -1,4 +1,5 @@
 - 🏠️ [Home](https://github.com/boostcampwm2025/web10-beastcamp/wiki)
+- ⏰ [주간 일정표]
 
 ## 팀 문화
 
