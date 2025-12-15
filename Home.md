@@ -34,6 +34,8 @@
     <td align="center"><a href="https://github.com/JichanPark12">J124_박지찬</a></td>
     <td align="center"><a href="https://github.com/shininghyunho">J277_최현호</a></td>
   </tr>
+
+  <!-- 팀 내 역할 -->
   <tr>
     <td align="center"><span>BackEnd Leader</span></td>
     <td align="center"><span>UI/UX Leader</span></td>
