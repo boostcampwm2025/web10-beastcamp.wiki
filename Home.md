@@ -7,7 +7,6 @@
     <td align="center">
       <img src="https://github.com/user-attachments/assets/de6d9fe8-09df-4320-a688-4bdb42ac0470" width="120"><br>
       <b>Jerry</b>
-      <span>BackEnd Leader</span>
     </td>
     <td align="center">
       <img src="https://github.com/user-attachments/assets/9a4c1b24-6dba-4146-925d-1ca42fc9e148" width="120"><br>
@@ -34,5 +33,12 @@
     <td align="center"><a href="https://github.com/ParkTjgus">J110_박서현</a></td>
     <td align="center"><a href="https://github.com/JichanPark12">J124_박지찬</a></td>
     <td align="center"><a href="https://github.com/shininghyunho">J277_최현호</a></td>
+  </tr>
+  <tr>
+    <td align="center"><span>BackEnd Leader</span></td>
+    <td align="center"><span>UI/UX Leader</span></td>
+    <td align="center"><span>Project Leader</span></td>
+    <td align="center"><span>FrontEnd Leader</span></td>
+    <td align="center"><span>DevOps Leader</span></td>
   </tr>
 </table>
