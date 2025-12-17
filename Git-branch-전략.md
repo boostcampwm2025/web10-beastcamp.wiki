@@ -19,3 +19,7 @@ gitGraph
 
 - `release` branch를 고려하였지만 아직 개발 중인 서비스이기 때문에 필요 없다고 판단
 - `develop` branch를 `release` branch 처럼 사용
+
+---
+
+branch naming : 논의 중 
