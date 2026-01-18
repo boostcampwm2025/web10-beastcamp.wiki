@@ -17,4 +17,6 @@
 
 ## 발표 자료
 - 1️⃣ [1주차 데모](https://docs.google.com/presentation/d/10fcgdJwRQQsNQlSCct45udtAzfOgdw3s/edit?usp=drive_link&ouid=106408372518244439195&rtpof=true&sd=true)
-- 2️⃣ [2주차 데모(미정)]()
+- 2️⃣ [2주차 데모](https://www.figma.com/deck/O2TVHhY3FBZyddxSalHFQ8/%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C-2%EC%A3%BC%EC%B0%A8?node-id=68-180&t=wZFsT99pBgk9wykB-1)
+- 3️⃣ [3주차 데모](https://docs.google.com/presentation/d/13DDYNu6eIlqBLcT1VQqrnEqCjIl-9mO3HwF0HrTNdBQ/edit?usp=sharing)
+- 4️⃣ [4주차 데모](https://docs.google.com/presentation/d/1Rm8sgsVWkaLwK3vY-nRQsZkix3vpb_LkJpdSYIKzEsM/edit?slide=id.g3b80826cf12_0_0#slide=id.g3b80826cf12_0_0)
