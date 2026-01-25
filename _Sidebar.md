@@ -9,14 +9,14 @@
 
 ## 서비스 기획 및 설계
 - 📝 [기획서](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- 🎡 [시스템 구조]()
-- ☁️ [CI/CD 구조]()
+- 🎡 [시스템 구조](https://github.com/boostcampwm2025/web10-beastcamp/wiki/System-Architecture)
+- ☁️ [CI/CD 구조(미정)]()
 
 ## 팀 활동 
 
 - 📆 [데일리 스크럼 캘린더](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EC%BA%98%EB%A6%B0%EB%8D%94)
 - 💼 [회의록 캘린더](https://www.notion.so/chaegang/2c4748edda9b808fb6e7fffd673e3fda)
-- 🤔 [회고]()
+- 🤔 [회고(미정)]()
 
 ## 발표 자료
 - 1️⃣ [1주차 발표](https://docs.google.com/presentation/d/10fcgdJwRQQsNQlSCct45udtAzfOgdw3s/edit?usp=drive_link&ouid=106408372518244439195&rtpof=true&sd=true)
