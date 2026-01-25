@@ -24,5 +24,5 @@
 - 3️⃣ [3주차 발표](https://docs.google.com/presentation/d/13DDYNu6eIlqBLcT1VQqrnEqCjIl-9mO3HwF0HrTNdBQ/edit?usp=sharing)
 - 4️⃣ [4주차 발표](https://docs.google.com/presentation/d/1Rm8sgsVWkaLwK3vY-nRQsZkix3vpb_LkJpdSYIKzEsM/edit?slide=id.g3b80826cf12_0_0#slide=id.g3b80826cf12_0_0)
 - 5️⃣ [5주차 발표](https://www.canva.com/design/DAG_IPExdYA/sMut21oUjxl_U8Z2pPb3tQ/view?utm_content=DAG_IPExdYA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hdb2cca4176)
-- 6️⃣ [6주차 발표]()
-- 7️⃣ [7주차 발표]()
+- 6️⃣ [6주차 발표(미정)]()
+- 7️⃣ [7주차 발표(미정)]()
