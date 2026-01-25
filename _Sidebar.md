@@ -12,7 +12,7 @@
 - 🎡 [시스템 구조]()
 - ☁️ [CI/CD 구조]()
 
-## 회의록
+## 팀 활동 
 
 - 📆 [데일리 스크럼 캘린더]()
 - 💼 [회의록 캘린더](https://www.notion.so/chaegang/2c4748edda9b808fb6e7fffd673e3fda)
