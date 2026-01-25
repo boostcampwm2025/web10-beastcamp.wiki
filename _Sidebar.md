@@ -4,7 +4,7 @@
 ## 팀 문화
 
 - 🤝 [Ground Rule](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- 🔒 [Convention(미정)]()
+- 🔒 [Convention](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - 🌳 [Git Branch 전략](https://github.com/boostcampwm2025/web10-beastcamp/wiki/Git-branch-%EC%A0%84%EB%9E%B5)
 
 ## 서비스 기획 및 설계
