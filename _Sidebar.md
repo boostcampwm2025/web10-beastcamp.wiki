@@ -12,6 +12,10 @@
 - 🎡 [시스템 구조](https://github.com/boostcampwm2025/web10-beastcamp/wiki/System-Architecture)
 - ☁️ [CI/CD 구조(미정)]()
 
+## 기술 문서
+
+- 
+
 ## 팀 활동 
 
 - 📆 [데일리 스크럼 캘린더](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EC%BA%98%EB%A6%B0%EB%8D%94)
