@@ -15,7 +15,7 @@
 
 ## 기술 문서
 
-- 
+- [💻 MSA 티켓 예매 환경에서의 배포 설계](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-%ED%8B%B0%EC%BC%93-%EC%98%88%EB%A7%A4-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84)
 
 ## 팀 활동 
 
