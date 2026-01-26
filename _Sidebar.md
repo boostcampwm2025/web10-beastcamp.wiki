@@ -9,9 +9,9 @@
 
 ## 서비스 기획 및 설계
 - 📝 [기획서](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- 👨‍💻 [시스템 설계도](https://github.com/boostcampwm2025/web10-beastcamp/wiki/System-Architecture)
-- 🎡 [클라우드 아키텍처](https://github.com/boostcampwm2025/web10-beastcamp/wiki/System-Architecture)
-- ☁️ [CI/CD 구조](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-pnpm-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%ED%99%98%EA%B2%BD%EC%9D%98-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
+- 👨‍💻 [대규모 티켓 예매 시스템 아키텍처 설계](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%8C%80%EA%B7%9C%EB%AA%A8-%ED%8B%B0%EC%BC%93-%EC%98%88%EB%A7%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84)
+- 🎡 [MSA 클라우드 아키텍처](https://github.com/boostcampwm2025/web10-beastcamp/wiki/System-Architecture)
+- ☁️ [MSA 모노레포 CI/CD 파이프라인](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-pnpm-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%ED%99%98%EA%B2%BD%EC%9D%98-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
 
 ## 기술 문서
 
