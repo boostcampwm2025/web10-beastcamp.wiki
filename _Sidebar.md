@@ -9,8 +9,9 @@
 
 ## 서비스 기획 및 설계
 - 📝 [기획서](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- 🎡 [시스템 구조](https://github.com/boostcampwm2025/web10-beastcamp/wiki/System-Architecture)
-- ☁️ [CI/CD 구조(미정)]()
+- 👨‍💻 [시스템 설계도](https://github.com/boostcampwm2025/web10-beastcamp/wiki/System-Architecture)
+- 🎡 [클라우드 아키텍처](https://github.com/boostcampwm2025/web10-beastcamp/wiki/System-Architecture)
+- ☁️ [CI/CD 구조](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-pnpm-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%ED%99%98%EA%B2%BD%EC%9D%98-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
 
 ## 기술 문서
 
