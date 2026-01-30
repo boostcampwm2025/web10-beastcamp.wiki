@@ -13,9 +13,13 @@
 ## 💻 기술적 설계 및 결정 근거(ADR)
 
 - [기술 스택 선정 이유]()
-- [MSA 티켓 예매 환경에서의 배포 설계](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-%ED%8B%B0%EC%BC%93-%EC%98%88%EB%A7%A4-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84)
-- [티켓팅 대기열 시스템 동작 원리]()
-- [티켓팅 스케쥴링]()
+- [모노레포 pnpm을 도입한 이유]()
+- [공연장 좌석 렌더링 방식]()
+- [티켓팅 중복 예매 방지]()
+- [모의 트래픽(봇) 발생 원리]()
+- [티켓팅 대기열 시스템 동작 알고리즘]()
+- [티켓팅 스케쥴링 방식]()
+- [대규모 트래픽을 감당하는 예매 시스템 아키텍처 확장](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%8C%80%EA%B7%9C%EB%AA%A8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84-%EB%B0%8F-%ED%99%95%EC%9E%A5-%EB%B0%A9%EC%95%88)
 
 ## 👨‍💻 시스템 설계
 
@@ -23,11 +27,10 @@
 -  [API 설계]()
 -  [티켓 예매 대기열 시스템 설계](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%8C%80%EA%B7%9C%EB%AA%A8-%ED%8B%B0%EC%BC%93-%EC%98%88%EB%A7%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84)
 
-## ☁️ 운영 및 배포
+## ☁️ 운영 및 배포 (Devops)
 
 - [MSA 모노레포 CI/CD 파이프라인](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-pnpm-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%ED%99%98%EA%B2%BD%EC%9D%98-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
-
-- [MSA 클라우드 아키텍처](https://github.com/boostcampwm2025/web10-beastcamp/wiki/System-Architecture)
+- [MSA 모노레포 배포 설계](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-%ED%8B%B0%EC%BC%93-%EC%98%88%EB%A7%A4-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84)
 
 
 ## 팀 활동
