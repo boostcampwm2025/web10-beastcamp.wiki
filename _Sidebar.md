@@ -1,23 +1,36 @@
 - 🏠️ [Home](https://github.com/boostcampwm2025/web10-beastcamp/wiki)
 - ⏰ [주간 일정표](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95)
 
-## 팀 문화
+## 🧑‍🤝‍🧑 팀 문화
 
 - 🤝 [Ground Rule](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - 🔒 [Convention](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - 🌳 [Git Branch 전략](https://github.com/boostcampwm2025/web10-beastcamp/wiki/Git-branch-%EC%A0%84%EB%9E%B5)
 
-## 서비스 기획 및 설계
-- 📝 [기획서](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- 👨‍💻 [대규모 티켓 예매 시스템 아키텍처 설계](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%8C%80%EA%B7%9C%EB%AA%A8-%ED%8B%B0%EC%BC%93-%EC%98%88%EB%A7%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84)
-- 🎡 [MSA 클라우드 아키텍처](https://github.com/boostcampwm2025/web10-beastcamp/wiki/System-Architecture)
-- ☁️ [MSA 모노레포 CI/CD 파이프라인](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-pnpm-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%ED%99%98%EA%B2%BD%EC%9D%98-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
+## 📝서비스 기획 및 설계
+-  [기획서](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
-## 기술 문서
+## 💻 기술적 설계 및 결정 근거(ADR)
 
-- [💻 MSA 티켓 예매 환경에서의 배포 설계](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-%ED%8B%B0%EC%BC%93-%EC%98%88%EB%A7%A4-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84)
+- [기술 스택 선정 이유]()
+- [MSA 티켓 예매 환경에서의 배포 설계](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-%ED%8B%B0%EC%BC%93-%EC%98%88%EB%A7%A4-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84)
+- [티켓팅 대기열 시스템 동작 원리]()
+- [티켓팅 스케쥴링]()
 
-## 팀 활동 
+## 👨‍💻 시스템 설계
+
+-  [ERD 설계]()
+-  [API 설계]()
+-  [티켓 예매 대기열 시스템 설계](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%8C%80%EA%B7%9C%EB%AA%A8-%ED%8B%B0%EC%BC%93-%EC%98%88%EB%A7%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84)
+
+## ☁️ 운영 및 배포
+
+- [MSA 모노레포 CI/CD 파이프라인](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-pnpm-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%ED%99%98%EA%B2%BD%EC%9D%98-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
+
+- [MSA 클라우드 아키텍처](https://github.com/boostcampwm2025/web10-beastcamp/wiki/System-Architecture)
+
+
+## 팀 활동
 
 - 📆 [데일리 스크럼 캘린더](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EC%BA%98%EB%A6%B0%EB%8D%94)
 - 💼 [회의록 캘린더](https://www.notion.so/chaegang/2c4748edda9b808fb6e7fffd673e3fda)
