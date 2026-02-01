@@ -13,7 +13,6 @@
 ## 💻 기술적 설계 및 결정 근거(ADR)
 
 - [기술 스택 선정 이유](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
-- [모노레포 pnpm을 도입한 이유]()
 - [공연장 좌석 렌더링 방식]()
 - [티켓팅 중복 예매 방지]()
 - [모의 트래픽(봇) 발생 원리]()
