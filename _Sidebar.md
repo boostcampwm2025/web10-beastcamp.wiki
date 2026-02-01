@@ -33,7 +33,7 @@
 ## ☁️ 운영 및 배포 (Devops)
 
 - [MSA 모노레포 CI/CD 파이프라인](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-pnpm-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%ED%99%98%EA%B2%BD%EC%9D%98-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
-- [MSA 배포 단위 통합 분리 전략 설계 및 시스템 구조 의사결정](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-%ED%8B%B0%EC%BC%93-%EC%98%88%EB%A7%A4-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84)
+- [MSA 배포 단위 통합 분리 전략 설계 및 시스템 구조 의사결정](https://github.com/boostcampwm2025/web10-beastcamp/wiki/MSA-%EB%B0%B0%ED%8F%AC-%EB%8B%A8%EC%9C%84-%ED%86%B5%ED%95%A9-%EB%B6%84%EB%A6%AC-%EC%A0%84%EB%9E%B5-%EC%84%A4%EA%B3%84-%EB%B0%8F-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%A1%B0-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 
 
 ## 팀 활동
