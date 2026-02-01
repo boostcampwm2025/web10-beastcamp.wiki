@@ -13,6 +13,7 @@
 ## 💻 기술적 설계 및 결정 근거(ADR)
 
 - [기술 스택 선정 이유](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
+- [ERD](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%ED%8B%B0%EC%BC%93%ED%8C%85-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98-ERD)
 - [공연장 좌석 렌더링 방식]()
 - [티켓팅 중복 예매 방지]()
 - [모의 트래픽(봇) 발생 원리]()
