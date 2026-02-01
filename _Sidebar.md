@@ -16,6 +16,7 @@
 - [ERD](https://github.com/boostcampwm2025/web10-beastcamp/wiki/ERD)
 - [공연장 좌석 설계 고민 과정](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B3%B5%EC%97%B0%EC%9E%A5-%EC%A2%8C%EC%84%9D-%EC%84%A4%EA%B3%84-%EA%B3%A0%EB%AF%BC-%EA%B3%BC%EC%A0%95)
 - [고성능 Ticket 예매 전략](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B3%A0%EC%84%B1%EB%8A%A5-Ticket-%EC%98%88%EB%A7%A4-%EC%A0%84%EB%9E%B5)
+- [Ticketing 스케쥴링 전략](https://github.com/boostcampwm2025/web10-beastcamp/wiki/Ticketing-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81-%EC%A0%84%EB%9E%B5)
 - [공연장 좌석 렌더링 방식]()
 - [티켓팅 중복 예매 방지]()
 - [모의 트래픽(봇) 발생 원리]()
