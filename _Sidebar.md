@@ -20,6 +20,7 @@
 - [티켓팅 대기열 시스템 동작 알고리즘]()
 - [티켓팅 스케쥴링 방식]()
 - [대규모 트래픽을 감당하는 예매 시스템 아키텍처 확장](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%8C%80%EA%B7%9C%EB%AA%A8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84-%EB%B0%8F-%ED%99%95%EC%9E%A5-%EB%B0%A9%EC%95%88)
+- [네트워크 측정 방식](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%B8%A1%EC%A0%95-%EB%B0%A9%EC%8B%9D-%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC)
 
 ## 👨‍💻 시스템 설계
 
