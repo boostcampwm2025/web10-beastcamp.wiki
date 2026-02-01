@@ -25,7 +25,7 @@
 ## 👨‍💻 시스템 설계
 
 - [ERD 설계](https://github.com/boostcampwm2025/web10-beastcamp/wiki/ERD)
-- [API 설계(미정)]()
+- [API 설계](https://github.com/boostcampwm2025/web10-beastcamp/wiki/API-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C.)
 - [티켓 예매 대기열 시스템 설계](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%ED%8B%B0%EC%BC%93-%EC%98%88%EB%A7%A4-%EB%8C%80%EA%B8%B0%EC%97%B4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84)
 - [시스템 구조 문제점 및 개선 방안](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%A1%B0-%EB%AC%B8%EC%A0%9C%EC%A0%90-%EB%B0%8F-%EA%B0%9C%EC%84%A0%EB%B0%A9%EC%95%88)
 - [대규모 시스템 아키텍처 설계 및 확장 방안](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%8C%80%EA%B7%9C%EB%AA%A8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84-%EB%B0%8F-%ED%99%95%EC%9E%A5-%EB%B0%A9%EC%95%88)
