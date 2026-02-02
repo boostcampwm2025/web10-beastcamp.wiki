@@ -52,7 +52,7 @@ setTimeout으로 1분뒤 open,
 
 setTimeout으로 스케쥴링을 진행하면 비지니스 로직 자체는 굉장히 간편해집니다.
 
-<img width="855" height="530" alt="image" src="https://github.com/user-attachments/assets/14d53d6b-5e2c-4f9d-8d02-cb282f5931c2" />
+<img width="455" height="330" alt="image" src="https://github.com/user-attachments/assets/14d53d6b-5e2c-4f9d-8d02-cb282f5931c2" />
 
 단순하게 특정시간 뒤에 다음 작업을 진행하기만 하면 됩니다.
 
