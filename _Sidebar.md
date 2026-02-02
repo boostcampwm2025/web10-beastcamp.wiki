@@ -16,7 +16,7 @@
 - [공연장 좌석 설계 고민 과정](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B3%B5%EC%97%B0%EC%9E%A5-%EC%A2%8C%EC%84%9D-%EC%84%A4%EA%B3%84-%EA%B3%A0%EB%AF%BC-%EA%B3%BC%EC%A0%95)
 - [고성능 Ticket 예매 전략](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B3%A0%EC%84%B1%EB%8A%A5-Ticket-%EC%98%88%EB%A7%A4-%EC%A0%84%EB%9E%B5)
 - [Ticketing 스케쥴링 전략](https://github.com/boostcampwm2025/web10-beastcamp/wiki/Ticketing-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81-%EC%A0%84%EB%9E%B5)
-- [공연장 좌석 렌더링 방식(미정)]()
+- [Frontend의 SVG 예매 지도 렌더링 프로세스](https://github.com/boostcampwm2025/web10-beastcamp/wiki/Frontend%EC%9D%98-SVG-%EC%98%88%EB%A7%A4-%EC%A7%80%EB%8F%84-%EB%A0%8C%EB%8D%94%EB%A7%81-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
 - [모의 트래픽(봇) 발생 원리(미정)]()
 - [티켓팅 대기열 시스템 동작 알고리즘(미정)]()
 - [네트워크 측정 방식](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%B8%A1%EC%A0%95-%EB%B0%A9%EC%8B%9D-%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC)
