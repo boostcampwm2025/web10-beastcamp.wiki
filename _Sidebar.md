@@ -18,7 +18,7 @@
 - [Ticketing 스케쥴링 전략](https://github.com/boostcampwm2025/web10-beastcamp/wiki/Ticketing-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81-%EC%A0%84%EB%9E%B5)
 - [Frontend의 SVG 예매 지도 렌더링 프로세스](https://github.com/boostcampwm2025/web10-beastcamp/wiki/Frontend%EC%9D%98-SVG-%EC%98%88%EB%A7%A4-%EC%A7%80%EB%8F%84-%EB%A0%8C%EB%8D%94%EB%A7%81-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
 - [모의 트래픽(봇) 발생 원리(미정)]()
-- [티켓팅 대기열 시스템 동작 알고리즘(미정)]()
+- [티켓팅 대기열 시스템 동작 알고리즘](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%ED%8B%B0%EC%BC%93%ED%8C%85-%EB%8C%80%EA%B8%B0%EC%97%B4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%8F%99%EC%9E%91-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
 - [네트워크 측정 방식](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%B8%A1%EC%A0%95-%EB%B0%A9%EC%8B%9D-%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC)
 - [예매 시스템 상태 관리: Native Context 분리 및 합성 패턴 도입](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EC%98%88%EB%A7%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC:-Native-Context-%EB%B6%84%EB%A6%AC-%EB%B0%8F-%ED%95%A9%EC%84%B1-%ED%8C%A8%ED%84%B4-%EB%8F%84%EC%9E%85)
 
