@@ -9,7 +9,7 @@
 
 ## 📝서비스 기획 및 설계
 -  [기획서](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-
+-  [프로덕트 백로그](https://github.com/orgs/boostcampwm2025/projects/271)
 ## 💻 기술적 설계 및 결정 근거(ADR)
 
 - [기술 스택 선정 이유](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
