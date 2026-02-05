@@ -1,4 +1,3 @@
-# Virtual User(모의 트래픽) 발생 원리
 저희 모의 트래픽은 queue-backend에서 가상 유저를 “대기열에 주입”하고, 대기열 처리(Lua) 과정에서 가상 유저만 “작업 큐로 분리”한 뒤, ticket-server의 VirtualUserWorker가 이를 소비하며 실제 예매 로직(ReservationService.reserve)을 호출하는 방식으로 동작합니다.
 
 ## 1) 가상 유저 “생성” (대기열 주입)
