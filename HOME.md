@@ -42,6 +42,14 @@
     <td align="center"><a href="https://github.com/JichanPark12">J124_박지찬</a></td>
     <td align="center"><a href="https://github.com/shininghyunho">J277_최현호</a></td>
   </tr>
+
+  <tr>
+    <td align="center">Backend Leader</td>
+    <td align="center">UI/UX Leader</td>
+    <td align="center">Project Leader/MC</td>
+    <td align="center">Frontend Leader</td>
+    <td align="center">DevOps Leader</td>
+  </tr>
 </table>
 
 ## 🎯 주요 기능
