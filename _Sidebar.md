@@ -49,4 +49,4 @@
 - 4️⃣ [4주차 발표](https://docs.google.com/presentation/d/1Rm8sgsVWkaLwK3vY-nRQsZkix3vpb_LkJpdSYIKzEsM/edit?slide=id.g3b80826cf12_0_0#slide=id.g3b80826cf12_0_0)
 - 5️⃣ [5주차 발표](https://www.canva.com/design/DAG_IPExdYA/sMut21oUjxl_U8Z2pPb3tQ/view?utm_content=DAG_IPExdYA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hdb2cca4176)
 - 6️⃣ [6주차 발표](https://www.canva.com/design/DAG_yBrD2BY/nZ_18uFuZlfnndwIB9dydA/view?utm_content=DAG_yBrD2BY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h2e7066712a)
-- 7️⃣ [7주차 발표](https://www.figma.com/deck/I6z1NJOFnbdrkTBTcqjjUm/%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C?node-id=1-295&t=2GuaA8ztMyXTVwmn-1)
+- 7️⃣ [7주차 발표](https://www.figma.com/deck/I6z1NJOFnbdrkTBTcqjjUm/%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C?node-id=1-84&t=2GuaA8ztMyXTVwmn-1)
