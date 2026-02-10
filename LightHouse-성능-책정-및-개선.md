@@ -154,7 +154,9 @@ const geistMono = Geist_Mono({
 
 #### 효과
 ✅ **FOUT 방지**: `display: "swap"` 설정으로 폰트 로드 중에도 대체 폰트로 즉시 렌더링
+
 ✅ **선로딩**: `preload: true`로 폰트를 우선적으로 로드하여 전환 시간 최소화
+
 ✅ **CLS 감소**: 폰트 변경으로 인한 레이아웃 시프트 최소화
 
 ---
@@ -183,7 +185,9 @@ const geistMono = Geist_Mono({
 
 #### 효과
 ✅ **레이아웃 예약**: fallback과 실제 콘텐츠 모두 동일한 최소 높이 보장
+
 ✅ **CLS 개선**: 콘텐츠 변경 시 레이아웃 변화 없음
+
 ✅ **시각적 안정성**: 사용자 경험 개선
 
 ---
@@ -201,15 +205,13 @@ Tailwind v4 표준 클래스로 변경:
 | `flex-shrink-0` | `shrink-0` |
 | `min-h-[3rem]` | `min-h-12` |
 
-**적용 파일**:
-- `frontend/app/_source/components/scheduledTicketing/TicketingPreviewCard.tsx:21`
-- `frontend/app/_source/components/scheduledTicketing/TicketingPreviewCard.tsx:45`
-- `frontend/app/_source/components/scheduledTicketing/TicketingPreviewCard.tsx:51,67`
-- `frontend/app/yes24/_source/components/Yes24PerformanceDetail.tsx:147`
+
 
 #### 효과
 ✅ **CSS 번들 크기 감소**: 표준 클래스 사용으로 중복 스타일 제거
+
 ✅ **일관성 향상**: Tailwind v4의 최적화된 클래스 사용
+
 ✅ **유지보수성**: 표준 네이밍으로 가독성 향상
 
 ---
@@ -242,9 +244,13 @@ const Chat = dynamicImport(() => import("./_source/components/chat/Chat"), {
 ```
 
 #### 효과
+
 ✅ **초기 번들 크기 감소**: Chat 컴포넌트가 별도 청크로 분리되어 필요할 때만 로드
+
 ✅ **TBT 개선**: 초기 JavaScript 실행 시간 단축으로 Total Blocking Time 감소
+
 ✅ **FCP 개선**: 메인 번들이 작아져서 First Contentful Paint 빨라짐
+
 ✅ **사용자 경험**: 스켈레톤 UI로 로딩 상태를 자연스럽게 표시
 
 ---
@@ -261,7 +267,9 @@ poweredByHeader: false,   // X-Powered-By 헤더 제거로 보안 향상
 
 #### 효과
 ✅ **전송 크기 감소**: gzip/brotli 압축으로 네트워크 전송량 대폭 감소
+
 ✅ **보안 강화**: 서버 정보 노출 방지
+
 ✅ **응답 속도**: 작은 페이로드로 더 빠른 다운로드
 
 ---
@@ -301,53 +309,6 @@ poweredByHeader: false,   // X-Powered-By 헤더 제거로 보안 향상
 
 🎯 **접근성 유지**
 - 성능 개선과 동시에 접근성 점수 96/100 유지
-
----
-
-## 권장 사항
-
-### 1. 성능 측정 및 검증
-
-다음 명령어로 프로덕션 빌드 후 Lighthouse를 재측정하여 개선 효과를 확인하세요:
-
-```bash
-cd frontend
-npm run build
-npm run start
-```
-
-그 후 Chrome DevTools에서 Lighthouse를 실행:
-1. Chrome 개발자 도구 열기 (F12)
-2. Lighthouse 탭 선택
-3. 카테고리에서 "Performance" 선택
-4. "Analyze page load" 클릭
-
-### 2. 추가 개선 가능 항목
-
-#### 2.1 OG 이미지 최적화
-- `public/open_graph.png` (1.8MB) 크기 감소
-- WebP 또는 AVIF 포맷으로 변환 권장
-
-#### 2.2 SVG 최적화
-- 대용량 SVG 파일들 (216KB, 36KB, 34KB) SVGO로 최적화
-- 불필요한 메타데이터 및 주석 제거
-
-#### 2.3 폰트 서브셋팅
-- 한글 전용 서브셋 생성으로 폰트 크기 추가 감소
-- 사용하지 않는 문자 범위 제거
-
-#### 2.4 서비스 워커 도입
-- 오프라인 지원 및 캐싱 전략 구현
-- 반복 방문 시 로딩 속도 대폭 개선
-
-### 3. 모니터링
-
-지속적인 성능 모니터링을 위해 다음을 권장합니다:
-- 정기적인 Lighthouse 측정 (주간/월간)
-- Core Web Vitals 모니터링 (Google Search Console)
-- 실제 사용자 성능 데이터 수집 (RUM - Real User Monitoring)
-
----
 
 ## 📌 참고 자료
 
