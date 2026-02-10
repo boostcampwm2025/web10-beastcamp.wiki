@@ -23,7 +23,7 @@
 - [네트워크 측정 방식](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%B8%A1%EC%A0%95-%EB%B0%A9%EC%8B%9D-%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC)
 - [예매 시스템 상태 관리: Native Context 분리 및 합성 패턴 도입](https://github.com/boostcampwm2025/web10-beastcamp/wiki/%EC%98%88%EB%A7%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC:-Native-Context-%EB%B6%84%EB%A6%AC-%EB%B0%8F-%ED%95%A9%EC%84%B1-%ED%8C%A8%ED%84%B4-%EB%8F%84%EC%9E%85)
 
-## 유지보수 & 리팩토링 & 성능 개선 
+## 🛠️ 유지보수 & 리팩토링 & 성능 개선 
 
 - [🚀 LightHouse 성능 분석 및 개선보고서](https://github.com/boostcampwm2025/web10-beastcamp/wiki/LightHouse-%EC%84%B1%EB%8A%A5-%EC%B1%85%EC%A0%95-%EB%B0%8F-%EA%B0%9C%EC%84%A0)
 - [🖥️ Prometheus & Grafana 모니터링 시스템(작성예정)]()
